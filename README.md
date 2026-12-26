@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/English-Hub1/SGSS-Keys-Vault/releases/latest"><strong>Download Latest Windows Installer (.exe)</strong></a> ·
+  <a href="https://github.com/Walusimbi-Leon/SGSS-Keys-Vault/releases/latest"><strong>Download Latest Windows Installer (.exe)</strong></a> ·
   <a href="https://donate-to-sgss.pages.dev/"><strong>Donate / Support SGSS</strong></a> ·
   <a href="https://discord.gg/sRdgEJmDwp"><strong>Discord Community</strong></a>
 </p>
@@ -52,7 +52,7 @@
 
 ## Download & Installation
 
-1. Open the [Releases page](https://github.com/English-Hub1/SGSS-Keys-Vault/releases/latest).
+1. Open the [Releases page](https://github.com/Walusimbi-Leon/SGSS-Keys-Vault/releases/latest).
 2. Download the latest **`SGSS-Keys-Vault-Version-*.exe`** installer.
 3. Run the installer and follow the setup wizard. You can optionally create a desktop shortcut and associate `.kdbx` vault files with **SGSS Keys Vault**.
 
